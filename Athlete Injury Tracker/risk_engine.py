@@ -34,3 +34,4 @@ def compute_risk_score(acwr: float, soreness: float, sleep_hours: float, mobilit
     risk = (0.4 * acwr_score + 0.3 * soreness_score +
             0.15 * sleep_penalty + 0.15 * mobility_penalty) * 100.0
     return round(risk, 1)
+
