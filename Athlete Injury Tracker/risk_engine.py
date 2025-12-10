@@ -36,5 +36,5 @@ def compute_risk_score(acwr: float, soreness: float, sleep_hours: float, mobilit
     return round(risk, 1)
 
 
-def compare_risk_score(acwr:float
+
 
